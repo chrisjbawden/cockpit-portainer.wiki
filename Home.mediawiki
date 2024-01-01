@@ -1,0 +1,8 @@
+Welcome to the cockpit-portainer-application wiki!
+
+<br>
+<br>
+
+Quick links - 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/chrisjbawden/cockpit-portainer-application/wiki/Might-be-having-an-issue">Having an issue loading</a>
