@@ -1,7 +1,6 @@
 Welcome to the cockpit-portainer-application wiki!
 
 <br>
-<br>
 
 Quick links - 
 
